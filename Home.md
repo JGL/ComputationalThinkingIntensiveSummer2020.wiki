@@ -47,13 +47,13 @@ Kim Chin aka Tuff Watcher
 
 Gabba aka 'Annoying Swami'
 
-How to you want people to address you? Gabba she/her
-How are you feeling today? sleeeeeeeeeeeeepy
-What course are you doing at UAL? 2nd year of BA Graphic Communication Design!
-Favourite song at the moment? Romance With a Memory by Oliver Sim
-Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
-Favourite artist at the moment: glass animals lol
-Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
+- How to you want people to address you? Gabba she/her
+- How are you feeling today? sleeeeeeeeeeeeepy
+- What course are you doing at UAL? 2nd year of BA Graphic Communication Design!
+- Favourite song at the moment? Romance With a Memory by Oliver Sim
+- Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
+- Favourite artist at the moment: glass animals lol
+- Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
 
 Mahija Mandalika aka Unlucky Dominator
 - How to you want people to address you? Mahija (she/her)
