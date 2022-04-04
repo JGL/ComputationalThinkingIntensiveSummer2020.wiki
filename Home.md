@@ -54,3 +54,14 @@ Favourite song at the moment? Romance With a Memory by Oliver Sim
 Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
 Favourite artist at the moment: glass animals lol
 Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
+
+Eva halkenhauser aka Insane Observer
+- How to you want people to address you? Eva (she/her)
+- How are you feeling today? Enthusiastic and excited for the rest of the week
+- What course are you doing at UAL? Third year of BA (Hons) Fashion Buying and Merchandising
+- What is your Instagram? @evahalkenhauser (https://www.instagram.com/evahalkenhauser/)
+- Favourite song at the moment? Riot by Earl Sweatshirt
+- Favourite book at the moment? The Boys Club by Erika Katz
+- Favourite artist at the moment: David Hockney
+- Favourite thing to do at the moment: Knitting and listening to crime junkie 
+
