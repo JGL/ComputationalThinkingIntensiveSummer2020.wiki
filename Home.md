@@ -13,6 +13,17 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: Annie Albers
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
+
+Lauryna Narkeviciute aka Annoying Ninja
+- How to you want people to address you? Lauryna, she/her
+- How are you feeling today? Inspired
+- What course are you doing at UAL? MA Fine Art Digital
+- What is your Instagram? https://www.instagram.com/laurynanarkeviciute/
+- Favourite song at the moment? Therapy - Moderat
+- Favourite book at the moment? Too many of them
+- Favourite artist at the moment: UVA
+- Favourite thing to do at the moment: Experimenting and learning!
+
 Rocio Rey aka Phantom Destroyer
 - How to you want people to address you? Rocio, Ross, she/her
 - How are you feeling today? Happy and hungry!
