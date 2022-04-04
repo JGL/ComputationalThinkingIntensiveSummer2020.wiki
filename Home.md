@@ -47,13 +47,13 @@ Kim Chin aka Tuff Watcher
 
 Gabba aka 'Annoying Swami'
 
-How to you want people to address you? Gabba she/her
-How are you feeling today? sleeeeeeeeeeeeepy
-What course are you doing at UAL? 2nd year of BA Graphic Communication Design!
-Favourite song at the moment? Romance With a Memory by Oliver Sim
-Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
-Favourite artist at the moment: glass animals lol
-Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
+- How to you want people to address you? Gabba she/her
+- How are you feeling today? sleeeeeeeeeeeeepy
+- What course are you doing at UAL? 2nd year of BA Graphic Communication Design!
+- Favourite song at the moment? Romance With a Memory by Oliver Sim
+- Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
+- Favourite artist at the moment: glass animals lol
+- Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
 
 Mahija Mandalika aka Unlucky Dominator
 - How to you want people to address you? Mahija (she/her)
@@ -64,14 +64,3 @@ Mahija Mandalika aka Unlucky Dominator
 - Favourite book at the moment? Flowers for Algernon 
 - Favourite artist at the moment: Josef Albers and Kandinsky
 - Favourite thing to do at the moment: Read!!!
-
-Karen Hsu aka jgl aka cyber aka [Dynamic Observer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
-
-- How to you want people to address you? Karen she/her
-- How are you feeling today? Excited!
-- What course are you doing at UAL? Year 1 Creative Direction for Fashion at LCF
-- What is your Instagram? (@hsu.karen/ @karen.hsu__official)
-- Favourite song at the moment? Heat Waves (Glass Animals)
-- Favourite book at the moment? [The Seven Husbands of Evelyn Hugo, currently still reading that's why lol]
-- Favourite artist at the moment: Wes Anderson (film director)
-- Favourite thing to do at the moment: Crochet in hype park just like an old granny :)
