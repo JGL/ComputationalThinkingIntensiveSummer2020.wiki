@@ -22,7 +22,6 @@ Karen Hsu aka Dynamic Observer
 - Favourite book at the moment? [The Seven Husbands of Evelyn Hugo, currently still reading that's why lol]
 - Favourite artist at the moment: Wes Anderson (film director)
 - Favourite thing to do at the moment: Crochet in hype park just like an old granny :)
-- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
 Rocio Rey aka Phantom Destroyer
 - How to you want people to address you? Rocio, Ross, she/her
