@@ -115,3 +115,13 @@ Sanaa Fatima Asim AKA "Master Dreamer"
 - Favourite book at the moment? Radiance by Cat Valente ( think 50s Hollywood but in space + murder mystery)
 - Favourite artist at the moment: Hito Steyerl!
 - Favourite thing to do at the moment: I love love love going bouldering when I can!
+
+Ria B. aka Pesty Samurai
+- How to you want people to address you? Ria, Pesty, she/her
+- How are you feeling today? Excited but nervous about keeping up
+- What course are you doing at UAL? 2nd year of BA Media Communications
+- What is your Instagram? (Dont use it for mental health reasons)
+- Favourite song at the moment? Cut My Fingers Off - Ethan Bortnick
+- Favourite book at the moment? Python for Dummies 
+- Favourite artist at the moment: Devon Fay
+- Favourite thing to do at the moment: PC Gaming
