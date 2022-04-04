@@ -100,7 +100,7 @@ Jing Wang aka Respected Prophet
 - What course are you doing at UAL?  Illustration 
 - What is your Instagram?  [@jingwang_r]
 - Favourite song at the moment? [lithium flower]
-- Favourite book at the moment? [The left hand in the darkness]
+- Favourite book at the moment? [The left hand in the darkness by Ursula K LeGuin]
 - Favourite artist at the moment: Joan Miró
 - Favourite thing to do at the moment: Hanging out in the park and pinching the clay 
 
