@@ -116,12 +116,13 @@ Sanaa Fatima Asim AKA "Master Dreamer"
 - Favourite artist at the moment: Hito Steyerl!
 - Favourite thing to do at the moment: I love love love going bouldering when I can!
 
-Ria B. aka Pesty Samurai
-- How to you want people to address you? Ria, Pesty, she/her
-- How are you feeling today? Excited but nervous about keeping up
-- What course are you doing at UAL? 2nd year of BA Media Communications
-- What is your Instagram? (Dont use it for mental health reasons)
-- Favourite song at the moment? Cut My Fingers Off - Ethan Bortnick
-- Favourite book at the moment? Python for Dummies 
-- Favourite artist at the moment: Devon Fay
-- Favourite thing to do at the moment: PC Gaming
+Mina Fouladi aka Wicked Samurai
+
+How to you want people to address you? Mina, she/her
+How are you feeling today? Sleepy
+What course are you doing at UAL? MA Fine Art: Painting
+What is your Instagram? @foulmina
+Favourite song at the moment? Par 5 by Kitty Craft
+Favourite book at the moment? City of Lies by Ramita Navai
+Favourite artist at the moment: Dali
+Favourite thing to do at the moment: Looking after my tortoises
