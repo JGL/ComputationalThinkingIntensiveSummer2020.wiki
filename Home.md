@@ -14,16 +14,6 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 
 Karen Hsu aka Dynamic Observer 
 
-Olivia Martha a.k.a Intellectual Contender
-- How do you want people to address you? Oli (she/her)
-- How are you feeling today? Excited!!!
- What course are you doing at UAL? I am a first year student in the Fine Art Painting course
-- What is your Instagram? @_moodforart_ (https://www.instagram.com/_moodforart_/?hl=en-gb)
-- Favourite song at the moment? Half A Tab by Odunsi (The Engine)
-- Favourite book at the moment? A Brief History of Time by Stephen Hawking
-- Favourite artist at the moment: Refik Anadol
-- Favourite thing to do at the moment: Going to TkMaxx!!!
-
 - How to you want people to address you? Karen she/her
 - How are you feeling today? Excited!
 - What course are you doing at UAL? Year 1 Creative Direction for Fashion at LCF
@@ -63,3 +53,13 @@ Caroline Ashley aka Amateur Commander
 - Favourite book at the moment? The Dispossessed - Ursula K LeGuin
 - Favourite artist at the moment: Alexandra Bircken 
 - Favourite thing to do at the moment: Practicing art
+
+freya Mashru aka Foolish Bandit
+- How to you want people to address you? freya, she/her
+- How are you feeling today? excited!
+- What course are you doing at UAL? I'm in first year of BA media communication
+- What is your Instagram? @fmmashru123 
+- Favourite song at the moment? want ki baatein by dream note 
+- Favourite book at the moment? can't choose there are too many! 
+- Favourite artist at the moment: @siddhitells on instagram 
+- Favourite thing to do at the moment: going to the park, drinking boba 
