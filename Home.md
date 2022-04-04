@@ -32,3 +32,13 @@ Cheska Lotherington aka Insane Wanderer
 - Favourite book at the moment? Brave New World - super dystopian
 - Favourite artist at the moment: Gustav Metzger - saw his work yesterday at the Barbican so cool light polarised things
 - Favourite thing to do at the moment: Listen to music with headphones and nothing else!
+
+Caroline Ashley aka Amateur Commander
+- How to you want people to address you? Caroline 
+- How are you feeling today? Hungry and slightly confused 
+- What course are you doing at UAL? Fine Art Year 3 Chelsea
+- What is your Instagram? @carolineashleystudio (https://www.instagram.com/carolineashleystudio/)
+- Favourite song at the moment? 6 music
+- Favourite book at the moment? The Dispossessed - Ursula K LeGuin
+- Favourite artist at the moment: Alexandra Bircken 
+- Favourite thing to do at the moment: Practicing art
