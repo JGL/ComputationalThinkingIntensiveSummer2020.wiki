@@ -74,41 +74,14 @@ Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my 
 - Favourite artist at the moment: All of them
 - Favourite thing to do at the moment: Trying to recreate the food I’ve had at restaurants to varying degrees of success. :)
 
-Lynn Yang aka Fist Alarming
-- How to you want people to address you? Lynn (she/her)
-- How are you feeling today? HUNGRY!
-- What course are you doing at UAL? BA GCD at CSM
-- What is your Instagram? @jerrymeee
-- Favourite song at the moment? 1980 by Estelle
-- Favourite book at the moment? Crying in H-mart by Michelle Zauner
-- Favourite artist at the moment: Alexander Calder
-- Favourite thing to do at the moment: Swimming! just keep swimming hehe
 
-Ashley Towey aka Arrogant Observer
-- How to you want people to address you? Ashley, he/him
-- How are you feeling today? Tired but excited. 
-- What course are you doing at UAL? I'm studying Graphic Communication Design at CSM, in my 2nd year. 
-- What is your Instagram? [@echelon__design](https://www.instagram.com/echelon__design/)
-- Favourite song at the moment? [Raglan Road by The High Kings](https://www.youtube.com/watch?v=IkDL_Db8Jdw)
-- Favourite book at the moment? [DUNE - Children of Dune](https://www.abebooks.co.uk/book-search/title/children-of-dune/author/frank-herbert/)
-- Favourite artist at the moment: Ross Mason
-- Favourite thing to do at the moment: Driving in the car on cruisy roads listening to music.
+Yifan Feng aka Intellectual Criminal
 
-Jing Wang aka Respected Prophet
-- How to you want people to address you? Jing, she/her
-- How are you feeling today? Playful
-- What course are you doing at UAL?  Illustration 
-- What is your Instagram?  [@jingwang_r]
-- Favourite song at the moment? [lithium flower]
-- Favourite book at the moment? [The left hand in the darkness by Ursula K LeGuin]
-- Favourite artist at the moment: Joan Miró
-- Favourite thing to do at the moment: Hanging out in the park and pinching the clay 
-
-Titash aka Violent Overlord
-- How to you want people to address you? Titash (she/her)
-- How are you feeling today? Very mull-some
-- What course are you doing at UAL? MA Fine Art Computational Arts
-- Favourite song at the moment? [History Repeats by Brittany Howard] (https://www.youtube.com/watch?v=22yBChT-puE)
-- Favourite book at the moment? [ CAPS LOCK - The Circus of Dr. Lao ] (https://en.wikipedia.org/wiki/The_Circus_of_Dr._Lao)
-- Favourite artist at the moment: Danielle Braithwaite-Shirley
-- Favourite thing to do at the moment: Lounge and read!
+- How to you want people to address you? Yifan, he/they
+- How are you feeling today? Hungry and chilly. 
+- What course are you doing at UAL? MA/MSc Computing and Creative Industry (modular) at CCI
+- What is your Instagram? [@frankrian] (https://www.instagram.com/frankrian)
+- Favourite song at the moment? [I don’t wanna talk by Glass Animals](https://www.youtube.com/watch?v=UgzAH-NmrD4)
+- Favourite book at the moment? [Limbic by Peter Scalpello]
+- Favourite artist at the moment: Heather Glazzard 
+- Favourite thing to do at the moment: brewing coffee and CrossFit
