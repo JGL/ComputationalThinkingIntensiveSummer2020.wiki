@@ -22,3 +22,13 @@ Rocio Rey aka Phantom Destroyer
 - Favourite book at the moment? Maybe you should talk to someone by Lori Gottlieb
 - Favourite artist at the moment: Magritte
 - Favourite thing to do at the moment: Walking around the park with some music and :sparkles:feel the feelings:sparkles:
+
+Cheska Lotherington aka Insane Wanderer
+- How to you want people to address you? Cheska (she/her)
+- How are you feeling today? Very blessed and excited
+- What course are you doing at UAL? I do lots of bits and bobs within interaction design, art and tech, and also work at the CCI full time!
+- What is your Instagram? @cheskall (https://www.instagram.com/cheskall/)
+- Favourite song at the moment? My friends band’s song ‘Be Happy’ by Two Weeks In Nashville (https://open.spotify.com/track/7uHLKSfTiapPrsiMPcasKP?si=083edfba751646a0)
+- Favourite book at the moment? Brave New World - super dystopian
+- Favourite artist at the moment: Gustav Metzger - saw his work yesterday at the Barbican so cool light polarised things
+- Favourite thing to do at the moment: Listen to music with headphones and nothing else!
