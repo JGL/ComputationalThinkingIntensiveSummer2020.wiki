@@ -55,13 +55,12 @@ Favourite book at the moment? "EVERYTHING IS ILLUMINATED" IS JUST 🤌🤌🤌
 Favourite artist at the moment: glass animals lol
 Favourite thing to do at the moment: honestly writing my essay idk why, im questioning my health too
 
-Eva halkenhauser aka Insane Observer
-- How to you want people to address you? Eva (she/her)
-- How are you feeling today? Enthusiastic and excited for the rest of the week
-- What course are you doing at UAL? Third year of BA (Hons) Fashion Buying and Merchandising
-- What is your Instagram? @evahalkenhauser (https://www.instagram.com/evahalkenhauser/)
-- Favourite song at the moment? Riot by Earl Sweatshirt
-- Favourite book at the moment? The Boys Club by Erika Katz
-- Favourite artist at the moment: David Hockney
-- Favourite thing to do at the moment: Knitting and listening to crime junkie 
-
+Mahija Mandalika aka Unlucky Dominator
+- How to you want people to address you? Mahija (she/her)
+- How are you feeling today? Awesome!
+- What course are you doing at UAL? MA Art and Science
+- What is your Instagram? @mahija.mandalika (https://www.instagram.com/mahija.mandalika/)
+- Favourite song at the moment? Kadalalle by Sid Sriram
+- Favourite book at the moment? Flowers for Algernon 
+- Favourite artist at the moment: Josef Albers and Kandinsky
+- Favourite thing to do at the moment: Read!!!
