@@ -96,11 +96,12 @@ Reshmi Mohan aka Bittah Wizard
 - Favourite artist at the moment: Sanitary Panels
 - Favourite thing to do at the moment: Going to new places
 
+
 Yui Yamamoto - aka messy organizer
 - How to you want people to address you? Yui (she/her)
 - How are you feeling today? actually very stressed for my future and graduation work but all (pretend to be) ok!
 - What course are you doing at UAL? Performance & Design Practice - performance art, installation, space design is my thing.
-- What is your Instagram? @yuilovespomcat
+- What is your Instagram? [@yuilovespomcat](https://www.instagram.com/yuilovespomcat/)
 - Favourite song at the moment? Fukakoryoku - Vaundy, Mytyle Avenue - Floating Points
 - Favourite book at the moment? the last book I read was Memory of Polar Bear
 - Favourite artist at the moment: so many! but i would choose studio drift
