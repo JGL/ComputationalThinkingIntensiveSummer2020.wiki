@@ -42,3 +42,13 @@ Caroline Ashley aka Amateur Commander
 - Favourite book at the moment? The Dispossessed - Ursula K LeGuin
 - Favourite artist at the moment: Alexandra Bircken 
 - Favourite thing to do at the moment: Practicing art
+
+Anna Willis aka Lucy Conqueror
+
+- How to you want people to address you? Anna She/Her
+- How are you feeling today? Happy and chaotic
+- What course are you doing at UAL?  in my 3rd yr  BA Fine Art: Painting with DPS year
+- Favourite song at the moment? [@anna__sophronia](instagram.com/anna__sophronia)
+- Favourite book at the moment? [Many Times by Dijon]
+- Favourite artist at the moment: Helena Almeida
+- Favourite thing to do at the moment: listening to music with headphones and dancing  
