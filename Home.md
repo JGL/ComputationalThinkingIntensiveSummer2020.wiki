@@ -60,7 +60,7 @@ freya Mashru aka Foolish Bandit
 - What is your Instagram? @fmmashru123 
 - Favourite song at the moment? want ki baatein by dream note 
 - Favourite book at the moment? can't choose there are too many! 
-- Favourite artist at the moment: @siddhitells on instagram 
+- Favourite artist at the moment: @siddhitells(https://www.instagram.com/p/CbfJuwyPSL_/?utm_medium=copy_link) on instagram  
 - Favourite thing to do at the moment: going to the park, drinking boba 
 
 Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my name is just Kim on my birth certificate) aka Phantom Bandit.
