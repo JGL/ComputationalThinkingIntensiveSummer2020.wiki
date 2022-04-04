@@ -13,15 +13,6 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: Annie Albers
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
-Sahar Mangal aka Drunken Destroyer
-- How to you want people to address you? Sahar, Torr, she/her
-- How are you feeling today? Hungry, ready for a challenge 
-- What course are you doing at UAL? Final year of Graphic Communication Design @ CSM [@s.torr_m](https://www.instagram.com/s.torr_m/)
-- Favourite song at the moment? [High by Adekunle Gold]
-- Favourite book at the moment? [Hitchhikers guide to the gallery, Douglas Adams]
-- Favourite artist at the moment: Michael snow 
-- Favourite thing to do at the moment: Taking long walks!
-
 Rocio Rey aka Phantom Destroyer
 - How to you want people to address you? Rocio, Ross, she/her
 - How are you feeling today? Happy and hungry!
@@ -113,3 +104,14 @@ Favourite song at the moment? [Only if - Steve lacy]
 Favourite book at the moment? A dictionary of Color Combinations
 Favourite artist at the moment: Greg foraday
 Favourite thing to do at the moment: making music with friends and coding
+
+Sanaa Fatima Asim AKA "Master Dreamer"
+
+- How to you want people to address you? Sanaa , She/her
+- How are you feeling today? sleepy but smiling
+- What course are you doing at UAL? I study MA Global Collaborative Design Practice at UAL Camberwell
+- What is your Instagram? [@glumgrrl] [https://www.instagram.com/glumgrrl/]
+- Favourite song at the moment? HONEYMOON by my friend Jo Hill ( pls give it a listen! She just debuted! https://youtu.be/gOtOfAXMsHA / https://open.spotify.com/track/3pBVQynngYmTMnAsXnFXcF?si=cca18576497548c2)
+- Favourite book at the moment? Radiance by Cat Valente ( think 50s Hollywood but in space + murder mystery)
+- Favourite artist at the moment: Hito Steyerl!
+- Favourite thing to do at the moment: I love love love going bouldering when I can!
