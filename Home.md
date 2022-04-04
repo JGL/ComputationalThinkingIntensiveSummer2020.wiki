@@ -73,3 +73,13 @@ Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my 
 - Favourite book at the moment? [The Name of the Wind- Patrick Rothfuss] (lol follow me on Goodreads)
 - Favourite artist at the moment: All of them
 - Favourite thing to do at the moment: Trying to recreate the food I’ve had at restaurants to varying degrees of success. :)
+
+Lynn Yang aka Fist Alarming
+- How to you want people to address you? Lynn (she/her)
+- How are you feeling today? HUNGRY!
+- What course are you doing at UAL? BA GCD in CSM
+- What is your Instagram? @jerrymeee
+- Favourite song at the moment? 1980 by Estelle
+- Favourite book at the moment? Crying in H-mart by Michelle Zauner
+- Favourite artist at the moment: Alexander Calder
+- Favourite thing to do at the moment: Swimming! just keep swimming hehe
