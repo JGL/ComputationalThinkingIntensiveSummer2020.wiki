@@ -58,7 +58,7 @@ freya Mashru aka Foolish Bandit
 - How are you feeling today? excited!
 - What course are you doing at UAL? I'm in first year of BA media communication
 - What is your Instagram? @fmmashru123 
-- Favourite song at the moment? [waqt ki baatein] by dream note (https://open.spotify.com/album/35pKiC2zx1UzIgZgN48ZkO?highlight=spotify:track:0cJTjTH3XVTTJh8F4Uq1db) 
+- Favourite song at the moment? waqt ki baatein by dream note (https://open.spotify.com/album/35pKiC2zx1UzIgZgN48ZkO?highlight=spotify:track:0cJTjTH3XVTTJh8F4Uq1db) 
 - Favourite book at the moment? can't choose there are too many! 
 - Favourite artist at the moment: @siddhitells (https://www.instagram.com/p/CbfJuwyPSL_/?utm_medium=copy_link) on instagram 
 - Favourite thing to do at the moment: going to the park, drinking boba 
