@@ -92,4 +92,14 @@ Ashley Towey aka Arrogant Observer
 - Favourite song at the moment? [Raglan Road by The High Kings](https://www.youtube.com/watch?v=IkDL_Db8Jdw)
 - Favourite book at the moment? [DUNE - Children of Dune](https://www.abebooks.co.uk/book-search/title/children-of-dune/author/frank-herbert/)
 - Favourite artist at the moment: Ross Mason
-- Favourite thing to do at the moment: Driving in the car on cruisy roads listening to music. 
+- Favourite thing to do at the moment: Driving in the car on cruisy roads listening to music.
+
+Jing Wang aka Respected Prophet
+- How to you want people to address you? Jing, she/her
+- How are you feeling today? Playful
+- What course are you doing at UAL?  Illustration 
+- What is your Instagram?  [@jingwang_r]
+- Favourite song at the moment? [lithium flower]
+- Favourite book at the moment? [The left hand in the darkness]
+- Favourite artist at the moment: Joan Miró
+- Favourite thing to do at the moment: Hanging out in the park and pinching the clay 
