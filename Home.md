@@ -75,3 +75,12 @@ Jessica Renee Sammut [Master Mercenary - via the Wu-Tang name generator that Don
 - Favourite book at the moment? [All About Love by Bell Hooks)
 - Favourite artist at the moment: CRi
 - Favourite thing to do at the moment: Recording sounds
+
+Hi! My name is Ana Grajdeanu (She/Her) and today I am feeling excited but also tired! It's 5 am here (:
+my Wu-Tang name is Gentleman Assassin
+ - At UAL, I am doing the BA Virtual Reality course! It's new and my class has only 11 people in it lol. 
+- My instagram is @anabudu__ 
+- I've been following Eurovision for the past 10 years so I've been listening to all the songs this year; My fav so far is Sweeden, 'Hold Me Closer'
+- Currently reading, 'Klara and the Sun' by Kazuo Ishiguro
+- I love love love the Weeknd and Tove Lo <3
+- I enjoy crocheting and watching 'Modern Family' 
