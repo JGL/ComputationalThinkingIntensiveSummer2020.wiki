@@ -63,3 +63,14 @@ freya Mashru aka Foolish Bandit
 - Favourite book at the moment? can't choose there are too many! 
 - Favourite artist at the moment: @siddhitells on instagram 
 - Favourite thing to do at the moment: going to the park, drinking boba 
+
+Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my name is just Kim on my birth certificate) aka Phantom Bandit.
+
+- How to you want people to address you? Kim, she/her
+- How are you feeling today? Pumped!
+- What course are you doing at UAL? I’m currently in second year of the GCD at CSM. Hella fun course! 
+- What is your Instagram? [@kiimtrainor](https://www.instagram.com/kiimtrainor/)
+- Favourite song at the moment? [The Spoke- The Smile]
+- Favourite book at the moment? [The Name of the Wind- Patrick Rothfuss] (lol follow me on Goodreads)
+- Favourite artist at the moment: All of them
+- Favourite thing to do at the moment: Trying to recreate the food I’ve had at restaurants to varying degrees of success. :)
