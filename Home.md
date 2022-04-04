@@ -83,3 +83,13 @@ Lynn Yang aka Fist Alarming
 - Favourite book at the moment? Crying in H-mart by Michelle Zauner
 - Favourite artist at the moment: Alexander Calder
 - Favourite thing to do at the moment: Swimming! just keep swimming hehe
+
+Ashley Towey aka Arrogant Observer
+- How to you want people to address you? Ashley, he/him
+- How are you feeling today? Tired but excited. 
+- What course are you doing at UAL? I'm studying Graphic Communication Design at CSM, in my 2nd year. 
+- What is your Instagram? [@echelon__design](https://www.instagram.com/echelon__design/)
+- Favourite song at the moment? [Raglan Road by The High Kings](https://www.youtube.com/watch?v=IkDL_Db8Jdw)
+- Favourite book at the moment? [DUNE - Children of Dune](https://www.abebooks.co.uk/book-search/title/children-of-dune/author/frank-herbert/)
+- Favourite artist at the moment: Ross Mason
+- Favourite thing to do at the moment: Driving in the car on cruisy roads listening to music. 
