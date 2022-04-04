@@ -11,6 +11,17 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite song at the moment? [Sandstone by Nathan Fake](https://www.youtube.com/watch?v=__M7OE5uVbU)
 - Favourite book at the moment? [CAPS LOCK -How capitalism took hold of graphic design, and how to escape from it](https://www.valiz.nl/en/publications/caps-lock.html)
 - Favourite artist at the moment: Annie Albers
+
+Karen Hsu aka Dynamic Observer 
+
+- How to you want people to address you? Karen she/her
+- How are you feeling today? Excited!
+- What course are you doing at UAL? Year 1 Creative Direction for Fashion at LCF
+- What is your Instagram? (@hsu.karen/ @karen.hsu__official)
+- Favourite song at the moment? Heat Waves (Glass Animals)
+- Favourite book at the moment? [The Seven Husbands of Evelyn Hugo, currently still reading that's why lol]
+- Favourite artist at the moment: Wes Anderson (film director)
+- Favourite thing to do at the moment: Crochet in hype park just like an old granny :)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
 Rocio Rey aka Phantom Destroyer
@@ -42,12 +53,3 @@ Caroline Ashley aka Amateur Commander
 - Favourite book at the moment? The Dispossessed - Ursula K LeGuin
 - Favourite artist at the moment: Alexandra Bircken 
 - Favourite thing to do at the moment: Practicing art
-
-Sahar Mangal aka Drunken Destroyer
-- How to you want people to address you? Sahar, Torr, she/her
-- How are you feeling today? Hungry, ready for a challenge 
-- What course are you doing at UAL? Final year of Graphic Communication Design @ CSM [@s.torr_m](https://www.instagram.com/s.torr_m/)
-- Favourite song at the moment? [High by Adekunle Gold]
-- Favourite book at the moment? [Hitchhikers guide to the gallery, Douglas Adams]
-- Favourite artist at the moment: Michael snow 
-- Favourite thing to do at the moment: Taking long walks!
