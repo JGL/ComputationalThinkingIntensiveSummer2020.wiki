@@ -138,3 +138,14 @@ Eva halkenhauser aka Insane Observer
 - Favourite thing to do at the moment: Knitting and listening to crime junkie 
 
 
+UMI SAKAI-STOUTE AKA x-cessive
+How to you want people to address you? Umi, She/Her
+How are you feeling today? Loving these lectures, enjoying!
+What course are you doing at UAL? BA Graphic Communication Design Year 1
+What is your Instagram? @oishiiumi
+Favourite song at the moment? ナイトクルージング - Fishmans
+Favourite book at the moment? Project Japan - Metabolism (Architecture)
+Favourite artist at the moment: Francis Kere (Architect)
+Favourite thing to do at the moment: Enjoying the simple pleasures
+
+
