@@ -85,3 +85,13 @@ Yifan Feng aka Intellectual Criminal
 - Favourite book at the moment? [Limbic by Peter Scalpello]
 - Favourite artist at the moment: Heather Glazzard 
 - Favourite thing to do at the moment: brewing coffee and CrossFit
+
+Reshmi Mohan aka Bittah Wizard
+- How to you want people to address you? Reshmi she/her
+- How are you feeling today? Inspired and moody
+- What course are you doing at UAL? First year of my MA Performance Writing at CSM.
+- What is your Instagram? @reshmi.mohan
+- Favourite song at the moment? Your Existence by Wonstein
+- Favourite book at the moment? Annihilation of Caste by BR Ambedkar
+- Favourite artist at the moment: Sanitary Panels
+- Favourite thing to do at the moment: Going to new places
