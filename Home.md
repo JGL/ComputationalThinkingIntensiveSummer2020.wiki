@@ -42,6 +42,16 @@ Cheska Lotherington aka Insane Wanderer
 - Favourite artist at the moment: Gustav Metzger - saw his work yesterday at the Barbican so cool light polarised things
 - Favourite thing to do at the moment: Listen to music with headphones and nothing else!
 
+Mina Fouladi aka Wicked Samurai
+
+- How to you want people to address you? Mina, she/her
+- How are you feeling today? Sleepy
+- What course are you doing at UAL? MA Fine Art: Painting
+- What is your Instagram? @foulmina
+- Favourite song at the moment? Par 5 by Kitty Craft
+- Favourite book at the moment? City of Lies by Ramita Navai
+- Favourite artist at the moment: Dali
+- Favourite thing to do at the moment: Looking after my tortoises 
 
 Kim Chin aka Tuff Watcher
 - How to you want people to address you? Kim (she/her)
