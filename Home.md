@@ -94,3 +94,13 @@ Reshmi Mohan aka Bittah Wizard
 - Favourite book at the moment? Annihilation of Caste by BR Ambedkar
 - Favourite artist at the moment: Sanitary Panels
 - Favourite thing to do at the moment: Going to new places
+
+Kaan Savas aka Dynamic Prophet
+
+How are you feeling today? Excited and cold and hungry
+What course are you doing at UAL? I'm first year Interaction design Arts at LCC
+What is your Instagram? [@kaiuu75]
+Favourite song at the moment? [Only if - Steve lacy]
+Favourite book at the moment? A dictionary of Color Combinations
+Favourite artist at the moment: Greg foraday
+Favourite thing to do at the moment: making music with friends and coding
