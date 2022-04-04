@@ -175,3 +175,12 @@ Natalia Romero aka Violent Ninja
 * Favourite book at the moment? Wishful thinking - Carrie Fisher
 * Favourite artist at the moment: Amanda Ba
 * Favourite thing to do at the moment: drinking bubble tea while the sunshine hits me!!!! :)
+
+Sahar Mangal aka Drunken Destroyer
+- How to you want people to address you? Sahar, Torr, she/her
+- How are you feeling today? Hungry, ready for a challenge 
+- What course are you doing at UAL? Final year of Graphic Communication Design @ CSM [@s.torr_m](https://www.instagram.com/s.torr_m/)
+- Favourite song at the moment? [High by Adekunle Gold]
+- Favourite book at the moment? [Hitchhikers guide to the gallery, Douglas Adams]
+- Favourite artist at the moment: Michael snow 
+- Favourite thing to do at the moment: Taking long walks!
