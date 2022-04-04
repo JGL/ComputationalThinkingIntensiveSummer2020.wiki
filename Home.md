@@ -60,7 +60,7 @@ freya Mashru aka Foolish Bandit
 - What is your Instagram? @fmmashru123 
 - Favourite song at the moment? want ki baatein by dream note 
 - Favourite book at the moment? can't choose there are too many! 
-- Favourite artist at the moment: @siddhitells(https://www.instagram.com/p/CbfJuwyPSL_/?utm_medium=copy_link) on instagram  
+- Favourite artist at the moment: @siddhitells on instagram 
 - Favourite thing to do at the moment: going to the park, drinking boba 
 
 Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my name is just Kim on my birth certificate) aka Phantom Bandit.
@@ -103,3 +103,12 @@ Jing Wang aka Respected Prophet
 - Favourite book at the moment? [The left hand in the darkness]
 - Favourite artist at the moment: Joan Miró
 - Favourite thing to do at the moment: Hanging out in the park and pinching the clay 
+
+Titash aka Violent Overlord
+- How to you want people to address you? Titash (she/her)
+- How are you feeling today? Very mull-some
+- What course are you doing at UAL? MA Fine Art Computational Arts
+- Favourite song at the moment? [History Repeats by Brittany Howard] (https://www.youtube.com/watch?v=22yBChT-puE)
+- Favourite book at the moment? [ CAPS LOCK - The Circus of Dr. Lao ] (https://en.wikipedia.org/wiki/The_Circus_of_Dr._Lao)
+- Favourite artist at the moment: Danielle Braithwaite-Shirley
+- Favourite thing to do at the moment: Lounge and read!
