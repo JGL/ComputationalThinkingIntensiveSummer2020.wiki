@@ -86,6 +86,16 @@ Yifan Feng aka Intellectual Criminal
 - Favourite artist at the moment: Heather Glazzard 
 - Favourite thing to do at the moment: brewing coffee and CrossFit
 
+Lynn Yang aka Fist Alarming
+- How to you want people to address you? Lynn (she/her)
+- How are you feeling today? HUNGRY!
+- What course are you doing at UAL? BA GCD in CSM
+- What is your Instagram? @jerrymeee
+- Favourite song at the moment? 1980 by Estelle
+- Favourite book at the moment? Crying in H-mart by Michelle Zauner
+- Favourite artist at the moment: Alexander Calder
+- Favourite thing to do at the moment: Swimming! just keep swimming hehe
+
 Reshmi Mohan aka Bittah Wizard
 - How to you want people to address you? Reshmi she/her
 - How are you feeling today? Inspired and moody
