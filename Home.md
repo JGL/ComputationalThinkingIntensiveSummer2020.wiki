@@ -13,6 +13,15 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: Annie Albers
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/) for the third time through lockdown, after I got injured, again
 
+Natalia Romero aka Violent Ninja
+* How to you want people to address you? Nat, Natalia, she/her
+* How are you feeling today? Sleep deprived but excited!
+* What course are you doing at UAL? Fine Art Painting (2nd year) in Camberwell
+* What is your Instagram? @its.natali.g (art) and @its.natg (personal)
+* Favourite song at the moment? Como un G - Rosalia
+* Favourite book at the moment? Wishful thinking - Carrie Fisher
+* Favourite artist at the moment: Amanda Ba
+* Favourite thing to do at the moment: drinking bubble tea while the sunshine hits me!!!! :)
 Rocio Rey aka Phantom Destroyer
 - How to you want people to address you? Rocio, Ross, she/her
 - How are you feeling today? Happy and hungry!
