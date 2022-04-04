@@ -77,7 +77,7 @@ Kim Trainor aka Kim aka Kimberly (because no-one seems to like the fact that my 
 Lynn Yang aka Fist Alarming
 - How to you want people to address you? Lynn (she/her)
 - How are you feeling today? HUNGRY!
-- What course are you doing at UAL? BA GCD in CSM
+- What course are you doing at UAL? BA GCD at CSM
 - What is your Instagram? @jerrymeee
 - Favourite song at the moment? 1980 by Estelle
 - Favourite book at the moment? Crying in H-mart by Michelle Zauner
